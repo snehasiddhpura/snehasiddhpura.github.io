@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sneha Siddhpura | Cybersecurity Enthusiast &amp; SOC Analyst Aspirant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio of Sneha Siddhpura, B.Tech Cybersecurity student at Parul University: SOC, threat detection, vulnerability assessment and GRC projects.">
+<meta name="theme-color" content="#050914">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#050914; --bg2:#0a1226; --panel:#0c172e; --line:#17325a;
+  --cyan:#22e6ff; --blue:#2f7bff; --text:#d8e6ff; --mute:#8aa0c4;
+  --head:'Chakra Petch','Segoe UI',system-ui,sans-serif;
+  --body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));height:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--body);overflow-x:hidden;min-height:100%;
+  background-image:radial-gradient(60rem 30rem at 85% -5%,rgba(47,123,255,.16),transparent 60%),radial-gradient(40rem 25rem at 0% 40%,rgba(34,230,255,.07),transparent 60%)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.5;
+  background-image:linear-gradient(rgba(34,230,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(34,230,255,.045) 1px,transparent 1px);background-size:44px 44px;
+  mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%)}
+a{color:var(--cyan);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.15;letter-spacing:.01em}
+.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
+section{padding:5.5rem 0}
+h2{font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:.6rem;display:flex;align-items:center;gap:.8rem}
+h2::before{content:"";width:28px;height:2px;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 2.2rem}
+.mono{font-family:var(--mono)}
+
+/* nav */
+header.nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(5,9,20,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 1.1rem var(--head);color:#fff}.logo b{color:var(--cyan)}
+.links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.links a{color:var(--mute);font-size:.92rem;transition:color .2s}.links a:hover,.links a.on{color:var(--cyan)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--cyan);border-radius:8px;padding:.45rem .7rem;font:inherit;cursor:pointer}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:7rem 0 4rem;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.term-tag{font:500 .9rem var(--mono);color:var(--cyan);margin-bottom:1rem}
+.term-tag::after{content:"▍";animation:blink 1s steps(1) infinite;margin-left:2px}
+@keyframes blink{50%{opacity:0}}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:700;color:#fff;text-shadow:0 0 28px rgba(34,230,255,.28)}
+.role{font:500 clamp(1.05rem,2.2vw,1.35rem) var(--head);color:var(--cyan);margin:.9rem 0}
+.tag{color:var(--mute);font:400 1rem var(--mono);margin-bottom:2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.35rem;border-radius:10px;border:1px solid var(--cyan);color:var(--cyan);font:600 .95rem var(--head);background:transparent;cursor:pointer;transition:.25s}
+.btn:hover{box-shadow:0 0 22px rgba(34,230,255,.45);background:rgba(34,230,255,.08)}
+.btn.fill{background:linear-gradient(135deg,var(--cyan),var(--blue));color:#02101f;border-color:transparent}
+.btn.sm{padding:.5rem .95rem;font-size:.85rem}
+.btn.off{border-color:var(--line);color:var(--mute);cursor:not-allowed}.btn.off:hover{box-shadow:none;background:none}
+.socials{display:flex;gap:1.2rem;margin-top:1.8rem;font:.9rem var(--mono)}
+/* hero shield */
+.shield{position:relative;aspect-ratio:1;max-width:380px;margin-inline:auto;width:100%}
+.shield svg{width:100%;height:100%;overflow:visible}
+.ring{transform-origin:200px 200px;animation:spin 40s linear infinite}
+.ring2{transform-origin:200px 200px;animation:spin 26s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:glow 3.2s ease-in-out infinite}
+@keyframes glow{50%{filter:drop-shadow(0 0 14px var(--cyan))}}
+.trace{stroke-dasharray:6 10;animation:dash 6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-160}}
+.chip-float{position:absolute;font:500 .72rem var(--mono);padding:.3rem .6rem;border:1px solid var(--line);background:rgba(12,23,46,.85);border-radius:6px;color:var(--cyan)}
+
+/* cards */
+.card{background:linear-gradient(180deg,var(--panel),rgba(12,23,46,.55));border:1px solid var(--line);border-radius:14px;padding:1.5rem;position:relative;transition:border-color .25s,box-shadow .25s}
+.card:hover{border-color:var(--cyan);box-shadow:0 0 24px rgba(34,230,255,.14)}
+.card::before{content:"";position:absolute;top:-1px;left:18px;width:46px;height:2px;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+
+/* about */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem}
+.fact{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.fact:last-child{border:0}.fact span:first-child{color:var(--mute)}.fact span:last-child{text-align:right}
+.focus{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+
+/* timeline */
+.tl{position:relative;margin-left:.6rem;padding-left:2rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;margin-bottom:1.6rem}
+.tl-item::before{content:"";position:absolute;left:calc(-2rem - 7px);top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.tl-item .when{font:500 .8rem var(--mono);color:var(--cyan)}
+.tl-item h3{font-size:1.1rem;margin:.2rem 0}
+.tl-item p{margin:0;color:var(--mute);font-size:.95rem;max-width:68ch}
+
+/* skills */
+.sk h3{font-size:1.05rem;margin-bottom:.9rem;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{font:400 .8rem var(--mono);padding:.28rem .65rem;border-radius:6px;border:1px solid var(--line);background:rgba(47,123,255,.08);color:var(--text)}
+
+/* projects */
+.shot{aspect-ratio:16/9;border:1px dashed var(--line);border-radius:10px;margin-bottom:1.1rem;display:grid;place-items:center;text-align:center;font:.8rem var(--mono);color:var(--mute);
+  background:repeating-linear-gradient(45deg,rgba(34,230,255,.03) 0 10px,transparent 10px 20px)}
+.proj h3{font-size:1.3rem;margin-bottom:.3rem}
+.proj .sub{color:var(--mute);font-size:.95rem;margin:0 0 .9rem}
+.proj ul{margin:0 0 1rem;padding-left:1.1rem;font-size:.92rem}.proj li{margin:.15rem 0}.proj li::marker{color:var(--cyan)}
+.proj .chips{margin-bottom:1.1rem}
+.proj{display:flex;flex-direction:column}.proj .btns{margin-top:auto}
+
+/* certs */
+.cert{display:flex;flex-direction:column;gap:.35rem;min-height:128px}
+.cert h3{font-size:1rem}.cert .iss{color:var(--mute);font-size:.88rem}
+.cert .ph{margin-top:auto;font:.72rem var(--mono);color:var(--mute);border-top:1px dashed var(--line);padding-top:.5rem}
+.cert .ico{color:var(--cyan);font:700 .75rem var(--mono)}
+
+/* edu */
+.edu .yr{font:.82rem var(--mono);color:var(--cyan)}.edu h3{font-size:1.1rem;margin:.3rem 0}.edu p{margin:0;color:var(--mute);font-size:.92rem}
+
+/* contact */
+.contact{text-align:center}.contact h2{justify-content:center}.contact .lead{margin-inline:auto}
+.contact .btns{justify-content:center}
+footer{border-top:1px solid var(--line);padding:1.6rem 0;color:var(--mute);font:.8rem var(--mono);text-align:center}
+
+/* reveal: only the hero load sequence animates; sections stay static */
+.hero .rise{opacity:0;transform:translateY(14px);animation:rise .7s ease forwards}
+.hero .rise:nth-child(2){animation-delay:.12s}.hero .rise:nth-child(3){animation-delay:.24s}.hero .rise:nth-child(4){animation-delay:.36s}.hero .rise:nth-child(5){animation-delay:.48s}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero .rise{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+@media (max-width:860px){
+  .hero .wrap,.about{grid-template-columns:1fr}.shield{max-width:260px;order:-1}
+  .burger{display:block}
+  .links{position:absolute;top:calc(64px + env(safe-area-inset-top,0px));left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line);display:none}
+  .links.open{display:flex}.links a{display:block;padding:.9rem 1.5rem}
+  section{padding:4rem 0}
+}
+@media print{header.nav,.btns,.socials{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="Home">sneha<b>@</b>secure</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="links">Menu</button>
+    <ul class="links" id="links">
+      <li><a href="#about">About</a></li><li><a href="#journey">Journey</a></li><li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li><li><a href="#certs">Certifications</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <div class="term-tag rise">$ whoami</div>
+      <h1 class="rise">Sneha Siddhpura</h1>
+      <div class="role rise">Cybersecurity Enthusiast | SOC Analyst Aspirant</div>
+      <div class="tag rise">Learning. Building. Securing.</div>
+      <div class="btns rise">
+        <a class="btn fill" href="#projects">View projects</a>
+        <a class="btn" href="Sneha_Sidhpura_Resume.pdf" download>Download resume</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+      <div class="socials rise">
+        <a href="https://www.linkedin.com/in/sneha-sidhpura-710a912ab" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/snehasiddhpura" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:snehasid74@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="shield" aria-hidden="true">
+      <svg viewBox="0 0 400 400" fill="none">
+        <circle class="ring" cx="200" cy="200" r="185" stroke="#17325a" stroke-width="1.5" stroke-dasharray="3 9"/>
+        <circle class="ring2" cx="200" cy="200" r="150" stroke="#2f7bff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="40 14 4 14"/>
+        <g class="trace" stroke="#22e6ff" stroke-opacity=".6" stroke-width="1.5">
+          <path d="M20 200H80L110 170H150"/><path d="M380 200H320L290 230H250"/><path d="M200 20V70L230 100"/><path d="M200 380V330L170 300"/>
+        </g>
+        <g fill="#22e6ff"><circle cx="20" cy="200" r="4"/><circle cx="380" cy="200" r="4"/><circle cx="200" cy="20" r="4"/><circle cx="200" cy="380" r="4"/></g>
+        <path class="pulse" d="M200 95L290 128V205C290 258 252 292 200 312C148 292 110 258 110 205V128Z" fill="#0c172e" stroke="#22e6ff" stroke-width="2.5"/>
+        <rect x="170" y="190" width="60" height="46" rx="6" stroke="#22e6ff" stroke-width="2.5" fill="#050914"/>
+        <path d="M180 190V176a20 20 0 0140 0V190" stroke="#22e6ff" stroke-width="2.5"/>
+        <circle cx="200" cy="211" r="5" fill="#22e6ff"/>
+      </svg>
+      <span class="chip-float" style="top:6%;right:0">SOC</span>
+      <span class="chip-float" style="bottom:12%;left:-2%">CVE / CVSS</span>
+      <span class="chip-float" style="bottom:2%;right:8%">MITRE ATT&amp;CK</span>
+    </div>
+  </div>
+</section>
+
+<section id="about"><div class="wrap">
+  <h2>About me</h2>
+  <div class="about">
+    <div class="card">
+      <p style="margin-top:0">I am a final-year cybersecurity student passionate about security operations, threat detection, vulnerability assessment, network security and security governance. I enjoy learning through practical projects and experimenting with cybersecurity tools.</p>
+      <p>I am working toward SOC Analyst and Governance, Risk &amp; Compliance (GRC) roles, and I am CEH and CSA certified through EC-Council.</p>
+      <div class="focus">
+        <span class="chip">Security operations</span><span class="chip">Threat detection</span><span class="chip">Vulnerability assessment</span><span class="chip">Network security</span><span class="chip">Security governance</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="fact"><span>Name</span><span>Sneha Siddhpura</span></div>
+      <div class="fact"><span>Studying</span><span>B.Tech Cybersecurity</span></div>
+      <div class="fact"><span>University</span><span>Parul University</span></div>
+      <div class="fact"><span>Based in</span><span>Vadodara, Gujarat, India</span></div>
+      <div class="fact"><span>Targeting</span><span>SOC Analyst, GRC</span></div>
+      <div class="fact"><span>Resume</span><span><a href="Sneha_Sidhpura_Resume.pdf" download>Download PDF</a></span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <h2>My cyber journey</h2>
+  <p class="lead">The milestones below come from my resume. Dates appear only where I have one.</p>
+  <div class="tl">
+    <div class="tl-item"><div class="when">2023</div><h3>Started B.Tech in Cybersecurity</h3><p>Began my degree at Parul University, Vadodara, building a base in networks, operating systems, databases and programming.</p></div>
+    <div class="tl-item"><div class="when">Certifications</div><h3>Industry training and credentials</h3><p>Completed CEH and CSA with EC-Council, plus Palo Alto Networks academy courses, NPTEL coursework, and training in ISO/IEC 27001:2022, SOC 2 and the DPDP Act, 2023.</p></div>
+    <div class="tl-item"><div class="when">Internship</div><h3>Cybersecurity Intern, Hactify (1 month)</h3><p>Worked with a professional team on security-focused tasks under guidance, building analytical and collaboration skills.</p></div>
+    <div class="tl-item"><div class="when">Projects</div><h3>Building security tools</h3><p>Built ARGUS SOC for detection and monitoring, VulnTrack for vulnerability management, and a Bash-based malware detector.</p></div>
+    <div class="tl-item"><div class="when">Now</div><h3>Final year, aiming for SOC and GRC roles</h3><p>Looking for entry-level opportunities where I can keep learning on real security work.</p></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Technical skills</h2>
+  <p class="lead">Grouped by area. These are the tools and topics I have studied or used in projects and coursework.</p>
+  <div class="grid g3">
+    <div class="card sk"><h3>Security operations</h3><div class="chips"><span class="chip">SOC fundamentals</span><span class="chip">SIEM fundamentals</span><span class="chip">Splunk</span><span class="chip">Threat detection</span><span class="chip">Incident response</span><span class="chip">Incident management</span><span class="chip">Intrusion detection</span><span class="chip">Threat intelligence</span><span class="chip">Malware analysis</span><span class="chip">MITRE ATT&amp;CK</span></div></div>
+    <div class="card sk"><h3>Vulnerability &amp; offensive tools</h3><div class="chips"><span class="chip">Kali Linux</span><span class="chip">Nmap</span><span class="chip">Burp Suite</span><span class="chip">SQLMap</span><span class="chip">Metasploit</span><span class="chip">Wireshark</span><span class="chip">VirusTotal</span><span class="chip">Vulnerability assessment</span><span class="chip">Penetration testing</span><span class="chip">OSINT</span><span class="chip">CVE, CPE, CVSS</span></div></div>
+    <div class="card sk"><h3>Risk &amp; compliance</h3><div class="chips"><span class="chip">Risk management</span><span class="chip">Risk prioritisation (CVSS)</span><span class="chip">ISO/IEC 27001:2022</span><span class="chip">SOC 2</span><span class="chip">DPDP Act 2023</span><span class="chip">Security reporting</span></div></div>
+    <div class="card sk"><h3>Network &amp; domains</h3><div class="chips"><span class="chip">Networking fundamentals</span><span class="chip">Network security</span><span class="chip">Cloud security</span><span class="chip">Web security</span><span class="chip">Firewall</span><span class="chip">Cryptography</span></div></div>
+    <div class="card sk"><h3>Programming &amp; scripting</h3><div class="chips"><span class="chip">Python</span><span class="chip">C</span><span class="chip">Java</span><span class="chip">Bash scripting</span><span class="chip">SQL</span><span class="chip">HTML</span></div></div>
+    <div class="card sk"><h3>Platforms &amp; development</h3><div class="chips"><span class="chip">Linux</span><span class="chip">Windows</span><span class="chip">AWS</span><span class="chip">Git &amp; GitHub</span><span class="chip">Flask</span><span class="chip">Node.js</span><span class="chip">MongoDB</span><span class="chip">SQLite</span></div></div>
+  </div>
+  <div class="card sk" style="margin-top:1.2rem"><h3>Core computer science</h3><div class="chips"><span class="chip">Data structures &amp; algorithms</span><span class="chip">Object-oriented programming</span><span class="chip">Operating systems</span><span class="chip">DBMS</span><span class="chip">Computer networks</span><span class="chip">Software engineering</span></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="lead">Hands-on builds in security monitoring, vulnerability management and malware detection.</p>
+  <div class="grid g3">
+    <article class="card proj">
+      <h3>ARGUS SOC</h3><p class="sub">A Python-based Security Operations Center simulator and detection engine.</p>
+      <ul><li>Authentication log analysis</li><li>Windows event monitoring</li><li>Endpoint detection</li><li>Network monitoring</li><li>Web log analysis</li><li>Threat detection and alert generation</li><li>Incident management</li></ul>
+      <div class="chips"><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">Pandas</span><span class="chip">Flask</span><span class="chip">SQLite</span></div>
+      <div class="btns"><a class="btn sm" href="https://github.com/pixelle74/ARGUS-SOC" target="_blank" rel="noopener noreferrer">View on GitHub</a></div>
+    </article>
+    <article class="card proj">
+      <h3>VulnTrack</h3><p class="sub">Automated vulnerability management project.</p>
+      <ul><li>Nmap scanning of authorised systems</li><li>Service identification</li><li>NVD CVE API integration</li><li>CVSS-based prioritisation</li><li>CPE and version matching</li></ul>
+      <div class="chips"><span class="chip">Python</span><span class="chip">Nmap</span><span class="chip">NVD API</span><span class="chip">CVSS</span><span class="chip">SQLite</span></div>
+      <div class="btns"><a class="btn sm" href="https://github.com/snehasiddhpura/vulntrack" target="_blank" rel="noopener noreferrer">View on GitHub</a></div>
+    </article>
+    <article class="card proj">
+      <h3>Bash Malware Detector</h3><p class="sub">A lightweight, rule-based malware detection tool built in Bash for basic static file analysis. Developed as an educational cybersecurity minor project.</p>
+      <ul><li>SHA-256 signature matching against a local database</li><li>Suspicious keyword and command-pattern detection</li><li>Risk classification from indicator scores</li><li>File type identification and scan logging</li></ul>
+      <div class="chips"><span class="chip">Bash</span><span class="chip">Git Bash</span><span class="chip">SHA-256</span><span class="chip">GNU grep</span><span class="chip">Linux CLI</span></div>
+      <div class="btns"><a class="btn sm" href="https://github.com/snehasiddhpura/Bash-script-based-Malware-Detector" target="_blank" rel="noopener noreferrer">View on GitHub</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+  <h2>Certifications</h2>
+  <p class="lead">Credential verification links will be added when I have them.</p>
+  <div class="grid g3">
+    <div class="card cert"><span class="ico">EC-COUNCIL</span><h3>Certified Ethical Hacker (CEH)</h3><span class="iss">EC-Council</span><span class="ph">Credential ID / verify link: placeholder</span></div>
+    <div class="card cert"><span class="ico">EC-COUNCIL</span><h3>Certified SOC Analyst (CSA)</h3><span class="iss">EC-Council</span><span class="ph">Credential ID / verify link: placeholder</span></div>
+    <div class="card cert"><span class="ico">GRC</span><h3>ISO/IEC 27001:2022 Certificate of Applied Competence</h3><span class="iss">The Art of Service Academy</span><span class="ph">Credential ID / verify link: placeholder</span></div>
+    <div class="card cert"><span class="ico">GRC</span><h3>SOC 2 (System and Organization Controls 2)</h3><span class="iss">xOps School</span><span class="ph">Credential ID / verify link: placeholder</span></div>
+    <div class="card cert"><span class="ico">GRC</span><h3>Digital Personal Data Protection Act, 2023 (DPDPA)</h3><span class="iss">DPDPA.com</span><span class="ph">Credential ID / verify link: placeholder</span></div>
+    <div class="card cert"><span class="ico">PALO ALTO</span><h3>Cybersecurity Foundation</h3><span class="iss">Palo Alto Networks Cybersecurity Academy</span><span class="ph">Credential ID / verify link: placeholder</span></div>
+    <div class="card cert"><span class="ico">PALO ALTO</span><h3>Network Security Fundamentals</h3><span class="iss">Palo Alto Networks Cybersecurity Academy</span><span class="ph">Credential ID / verify link: placeholder</span></div>
+    <div class="card cert"><span class="ico">NPTEL</span><h3>Cryptography and Network Security</h3><span class="iss">NPTEL, score 85%</span><span class="ph">Credential ID / verify link: placeholder</span></div>
+    <div class="card cert"><span class="ico">NPTEL</span><h3>Introduction to Internet of Things</h3><span class="iss">NPTEL, score 79%</span><span class="ph">Credential ID / verify link: placeholder</span></div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="grid g3">
+    <div class="card edu"><div class="yr">2023 to present</div><h3>B.Tech in Cybersecurity</h3><p>Parul University, Vadodara<br>CGPA: 8.0</p></div>
+    <div class="card edu"><h3>Class 12 (CBSE, PCM)</h3><p>Kendriya Vidyalaya No. 3, Jamnagar<br>78.8%</p></div>
+    <div class="card edu"><h3>Class 10 (CBSE)</h3><p>Kendriya Vidyalaya No. 3, Jamnagar<br>74.4%</p></div>
+  </div>
+  <p class="lead" style="margin:1.6rem 0 0"><strong style="color:var(--text)">Experience:</strong> Cybersecurity Intern at Hactify, 1 month.</p>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="lead">I am open to SOC Analyst and GRC opportunities. Email is the fastest way to reach me.</p>
+  <div class="btns">
+    <a class="btn fill" href="mailto:snehasid74@gmail.com">snehasid74@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/sneha-sidhpura-710a912ab" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a class="btn" href="https://github.com/snehasiddhpura" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a class="btn" href="Sneha_Sidhpura_Resume.pdf" download>Download resume</a>
+  </div>
+</div></section>
+</main>
+<footer>&copy; <span id="yr">2026</span> Sneha Siddhpura &middot; Vadodara, India</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'),l=document.getElementById('links');
+  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var links=[].slice.call(l.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)io.observe(s)});
+  }
+})();
+</script>
+</body>
+</html>
